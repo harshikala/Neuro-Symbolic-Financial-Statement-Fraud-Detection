@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model files (too large for GitHub — share via Drive)
+models/*.pt
+models/*.pkl
+models/*.json
+
+# Data files (too large)
+data/raw/*.csv
+data/processed/*.npy
+
+# Outputs (regenerated on run)
+outputs/*.csv
+outputs/*.json
+outputs/*.png
+outputs/*.ttl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
