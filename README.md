@@ -110,6 +110,16 @@ streamlit run app/streamlit_app.py
 
 Open http://localhost:8501 — use the sidebar to toggle between **Aggressive** and **Conservative** modes.
 
+### Download Model & Data Files
+
+Model weights and dataset are excluded from GitHub due to size limits.
+Download from Google Drive and extract into the project root:
+
+🔗 **[Download project_assets.zip](https://drive.google.com/drive/folders/1l28jEzPELaICwkO10C6pQabZz5pCcfDO?usp=sharing)**
+
+```bash
+unzip project_assets.zip
+
 ---
 
 ## Project Structure
